@@ -5,8 +5,6 @@
 * Create a getaway (a room) 
   * A user can create a trip plan
   * A user can invite other users to collaborate
-* AWS  
-  * Setting up S3 buckets
 * CSS Initial Layout 
   * Setting containers for overall app layout
 ## Tuesday - Wednesday
