@@ -19,3 +19,4 @@
 ## Thursday
   * Styling and seeding data, testing and fixing bugs, heroku final push 
   * README 
+
