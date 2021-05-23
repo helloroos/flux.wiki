@@ -17,5 +17,5 @@
   * Create calendar/date range to help facilitate trip dates
   * Users can upvote/down and comment on each suggestion
 ## Thursday
-  * Styling and seeding data, testing and fixing bugs, heroku final push - Thursday
-  * README - 0.25 DAY
+  * Styling and seeding data, testing and fixing bugs, heroku final push 
+  * README 
