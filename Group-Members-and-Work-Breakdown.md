@@ -1,17 +1,16 @@
 # Group Members and Work Breakdown
-  * Michelle Roos - Team Lead/ Flex
+  * Michelle Roos - Team Lead
     * Project Management, Head of Git merging
     * Will support backend lead
-  * Jessica Uphoff - Frontend Lead/ flex
+  * Jessica Uphoff - Frontend Lead
     * Focus on design and overall CSS layout
     * Will support React Lead
-  * Syldys Khomushku - React Lead/ flex 
+  * Syldys Khomushku - React Lead
     * In charge of React and front end logic
     * Will support CSS and Backend lead
-  * Evan Leon - Backend lead/ flex
+  * Evan Leon - Backend lead
     * In charge of backend logic, models, and sending information to frontend
     * will assist on date range front end
-
 
 # Daily Responsibilities 
 ## Monday 
