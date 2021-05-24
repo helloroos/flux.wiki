@@ -2,15 +2,13 @@
   * Michelle Roos - Team Lead
     * Overall project management 
     * Supporting backend Lead
-  * Jessica Uphoff - Frontend Lead
+  * Jessica Uphoff - Design / Frontend support
     * Focus on design and overall CSS layout
-    * Will support React Lead
-  * Syldys Khomushku - Floater (& React mastermind)
+    * Will support Frontend Lead
+  * Syldys Khomushku - Frontend Lead
     * In charge of React and front end logic
-    * Will support CSS and Backend lead
   * Evan Leon - Backend Lead
     * In charge of backend logic, models, and sending information to frontend
-    * will assist on date range front end
 
 # Daily Responsibilities 
 ## Monday 
