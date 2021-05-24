@@ -4,7 +4,7 @@
     * Supporting backend Lead
   * Jessica Uphoff - Design / Frontend support
     * Focus on design and overall CSS layout
-    * Will support Frontend Lead
+    * Will support Frontend & Backend Lead
   * Syldys Khomushku - Frontend Lead
     * In charge of React and front end logic
   * Evan Leon - Backend Lead
