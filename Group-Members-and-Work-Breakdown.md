@@ -1,14 +1,14 @@
 # Group Members and Work Breakdown
   * Michelle Roos - Team Lead
-    * Project Management, Head of Git merging
-    * Will support backend lead
+    * Overall project management 
+    * Supporting backend Lead
   * Jessica Uphoff - Frontend Lead
     * Focus on design and overall CSS layout
     * Will support React Lead
-  * Syldys Khomushku - React Lead
+  * Syldys Khomushku - Floater (& React mastermind)
     * In charge of React and front end logic
     * Will support CSS and Backend lead
-  * Evan Leon - Backend lead
+  * Evan Leon - Backend Lead
     * In charge of backend logic, models, and sending information to frontend
     * will assist on date range front end
 
